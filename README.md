@@ -147,12 +147,10 @@ https://github.com/Eklovya195/Vendor_Performance_Analysis
 # 🤝 Connect With Me  
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eklovya-sharma-b7577222a">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:eklovyasharma2004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eklovya-sharma-b7577222a)
+[![Email](https://img.shields.io/badge/Email-eklovyasharma2004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eklovyasharma2004@gmail.com)
+
 </p>
 
 ---
